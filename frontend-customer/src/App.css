@@ -1,0 +1,91 @@
+/* ══════════════════════════════════════════════════════════
+   MEOW CUSTOMER APP — Additional component styles
+══════════════════════════════════════════════════════════ */
+
+/* Horizontal scroll row — no scrollbar */
+.scroll-row {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  padding-bottom: 2px;
+}
+.scroll-row::-webkit-scrollbar { display: none; }
+
+/* Category pill */
+.cat-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 9999px;
+  border: 1.5px solid var(--color-border-default);
+  background: var(--color-surface-card);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all var(--duration-fast);
+  color: var(--color-text-secondary);
+}
+.cat-pill:hover { border-color: #F5A567; color: var(--color-text-primary); }
+.cat-pill.active {
+  background: #E88B47;
+  border-color: #E88B47;
+  color: white;
+  font-weight: 600;
+}
+
+/* Qty button */
+.qty-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 9999px;
+  border: 1.5px solid var(--color-border-default);
+  background: var(--color-surface-card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--color-text-primary);
+  transition: all var(--duration-fast);
+  font-size: 18px;
+  line-height: 1;
+}
+.qty-btn:hover  { border-color: #E88B47; color: #E88B47; background: #FFF8F3; }
+.qty-btn:active { transform: scale(0.92); }
+
+/* Option toggle */
+.opt-btn {
+  padding: 7px 14px;
+  border-radius: 9999px;
+  border: 1.5px solid var(--color-border-default);
+  background: var(--color-surface-card);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--duration-fast);
+  color: var(--color-text-secondary);
+}
+.opt-btn:hover  { border-color: #F5A567; }
+.opt-btn.active {
+  background: #FFF8F3;
+  border-color: #E88B47;
+  color: #C97035;
+  font-weight: 600;
+}
+
+/* Page wrapper */
+.page-wrap {
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: var(--color-surface-page);
+  position: relative;
+}
+
+/* Page enter animation */
+.page-enter {
+  animation: slideInUp 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
